@@ -1,0 +1,23 @@
+# Python缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
+.venv/
+
+# YOLO训练结果
+runs/
+
+# 数据集
+datasets/
+
+# 缓存文件
+*.cache
+
+# IDE配置
+.idea/
+.vscode/
+
+# 日志
+*.log
